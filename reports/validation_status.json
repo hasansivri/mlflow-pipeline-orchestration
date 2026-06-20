@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "rows": 200,
+  "columns": [
+    "amount",
+    "hour",
+    "num_tx_past_day",
+    "is_fraud"
+  ]
+}
